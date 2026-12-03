@@ -70,7 +70,7 @@ If the player is far enough away and has not attacked it, the Torch Stealer imme
 
 ### Hammer Skeleton
 
-Spawns underground, usually in groups of 1–2. It is hostile toward the player and attacks with powerful hammer strikes enhanced by a Weight, which pulls the player toward it.
+Spawns underground, usually in groups of 1–2. It is hostile toward the player and attacks with powerful hammer strikes enhanced by a Weight, which pulls the player toward it. When his health drops below 50%, he creates a freezing zone.
 
 ![Hammer Skeleton](hammer_skeleton.gif)
 
