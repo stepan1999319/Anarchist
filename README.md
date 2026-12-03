@@ -7,15 +7,15 @@ The primary focus was on expanding the vanilla survival experience—reminiscent
 
 ![Anarchist Add-on icon](pack_icon.png)
 
-#### Mobs
+## Mobs
 
-#### Vanilla Mob Additions
+### Vanilla Mob Additions
 
 #### Zombie with a Sack
 
 A vanilla zombie carrying a sack on its back. When killed, it spawns 1–2 baby zombies. You can see this mob in the combat system footage.
 
-#### Daytime Mobs
+### Daytime Mobs
 
 #### Acorn
 
@@ -55,7 +55,7 @@ The Spore effect deals damage to mobs that are not moving.
 
 ![Jungle Spores](mobs/spore.gif)
 
-#### Underground Mobs
+### Underground Mobs
 
 #### Miner
 
@@ -83,7 +83,7 @@ Spawns underground, usually in groups of 1–2. It is hostile toward the player 
 
 ![Hammer Skeleton](mobs/hammer_skeleton.gif)
 
-#### Progression Mobs
+### Progression Mobs
 
 #### Forest Sprout
 
@@ -107,7 +107,7 @@ They disappear at daytime, and only one group can exist at a time.
 
 ![Frost Souls — key interaction](mobs/snow_fairy2.gif)
 
-#### Event Mobs
+### Event Mobs
 
 #### Skeleton Guard
 
@@ -125,11 +125,11 @@ Spawns during the Night Fog event and attacks from long range with a crossbow, t
 
 ![Skeleton Sniper](mobs/sniper.gif)
 
-#### Bosses & Progression
+## Bosses & Progression
 
 This section showcases the boss encounters, progression restrictions, and the two currently available progression paths in **Anarchist**.
 
-#### Forest Spirit
+### Forest Spirit
 
 The Forest Spirit is the first mandatory boss. Until it is defeated, the player cannot hold, equip, or use metal items.
 
@@ -166,7 +166,7 @@ An aura surrounds the boss and creates an arena boundary that prevents the playe
 
 ![Forest Spirit — Loot](bosses/for_spi_3.gif)
 
-#### The Anarchist Path
+### The Anarchist Path
 
 The Anarchist Path is one of the three progression paths in the add-on. It challenges the player with a different set of encounters.
 
@@ -184,7 +184,7 @@ While active, Rage increases damage by **15%**. Its duration is extended wheneve
 
 ![Rage ability](bosses/rage.gif)
 
-#### The Player Path
+### The Player Path
 
 On this path, the player faces additional bosses built around smaller combat challenges.
 
@@ -224,7 +224,7 @@ The Dark Dagger becomes available after this encounter. It currently has no uniq
 
 ![Creature Cage No. 618 — Cutscene](bosses/plr618_scene.gif)
 
-#### In Progress
+### In Progress
 
 #### Frost Guardian
 
@@ -240,9 +240,9 @@ The Trader is the second boss on the Player Path. Unlike other encounters, this 
 
 ![Trader](bosses/traider_normal.png)
 
-#### Equipment and Progression Items
+## Equipment and Progression Items
 
-#### Armor Sets
+### Armor Sets
 
 One of the add-on's core mechanics, inspired by the **Fargo's Souls** mod for Terraria.
 
@@ -287,7 +287,7 @@ There is no limit on how many different set bonuses can be active at once. The c
 
 ![Leather Set](equipment/leather.gif)
 
-#### Statue
+### Statue
 
 A structure that appears near the player's spawn point. The statue is indestructible. Hostile mobs do not spawn nearby, and approaching it restores the player's health and hunger.
 
@@ -295,7 +295,7 @@ When the player comes close, the statue also displays a chat message indicating 
 
 ![Adam Statue](equipment/adam_statue.gif)
 
-#### Forest Totem
+### Forest Totem
 
 An item used to farm Acorns. Acorns spawn around the totem at an increased rate.
 
@@ -303,7 +303,7 @@ The Forest Totem is also required to enter the **Anarchist Path** and will serve
 
 ![Forest Totem](equipment/acorn_totem.gif)
 
-#### Anarchist Memory
+### Anarchist Memory
 
 Granted to the player when they enter the **Anarchist Path**. It provides hints and guidance for progressing through the boss encounters.
 
@@ -311,7 +311,7 @@ For now, the item also activates **Rage**, although this ability is planned to b
 
 ![Anarchist Memory](equipment/anarchist_memory.gif)
 
-#### Achievements
+### Achievements
 
 The player always has access to the **Memories** item in their inventory. Activating it opens a list of achievements that guide the player through the add-on's progression.
 
@@ -319,7 +319,7 @@ Achievements are divided by difficulty and progression path, and each category h
 
 ![Achievements interface](equipment/atchievments2.gif)
 
-#### Light Guides
+### Light Guides
 
 Items that implement a dynamic lighting system. Each one creates a summoned entity that follows the player and provides moving light.
 
@@ -327,7 +327,7 @@ Items that implement a dynamic lighting system. Each one creates a summoned enti
 
 ![Light Guide](equipment/lightner.gif)
 
-#### Wreaths
+### Wreaths
 
 Wearable equipment that improves the player's survivability. There are currently two wreaths: the **Wreath** and the **Thorny Wreath**.
 
@@ -338,7 +338,7 @@ Wearable equipment that improves the player's survivability. There are currently
 
 ![Wreath](equipment/wreath.gif)
 
-#### Underground Items
+### Underground Items
 
 Items designed to make mining and underground exploration more convenient. The current selection includes two unique items and the Light Guides. More underground content and equipment are planned to make exploration more dynamic and enjoyable.
 
@@ -347,7 +347,7 @@ Items designed to make mining and underground exploration more convenient. The c
 
 ![Ore Excavator](equipment/ore_excavator.gif)
 
-#### Technical Implementation
+### Technical Implementation
 
 The add-on replaces the vanilla armor interface with a custom health display showing the player's current health and maximum health.
 
@@ -355,13 +355,13 @@ This change was necessary because the armor and health systems have both been re
 
 ![Custom health and armor demonstration](equipment/demonstration.gif)
 
-#### Combat System
+## Combat System
 
 This section showcases the custom weapons, combat mechanics, and equipment interactions in **Anarchist**.
 
 ![Combat system — hammer and lunge](battle/hammer_and_lunge.gif)
 
-#### Parrying
+### Parrying
 
 Parrying can be triggered by using a shield just before taking damage. It can also be performed while the player is executing a lunge.
 
@@ -377,7 +377,7 @@ Boomerangs can be deflected by other projectiles, including other boomerangs. A 
 
 ![Boomerang parry](battle/boomerang_parry.gif)
 
-#### Tomes
+### Tomes
 
 A Tome can be equipped in the off-hand. Once summoned, it follows the player and automatically attacks hostile mobs.
 
@@ -385,7 +385,7 @@ While the Tome is on cooldown, the player can attack manually. This allows the T
 
 ![Tomes](battle/books.gif)
 
-#### Hammers
+### Hammers
 
 Hammers share the Mace's core mechanic, but also create an additional area-of-effect strike.
 
@@ -395,7 +395,7 @@ When the player wears Weights, a hammer creates an extra wave that pulls nearby 
 
 ![Hammer — additional attack](battle/weights2.gif)
 
-#### Spears
+### Spears
 
 Spears can be enhanced by equipping a Cloak. Cloaks increase the player's speed while running with the right mouse button held.
 
@@ -405,7 +405,7 @@ A regular spear attack can also impale mobs. The attack knocks back mobs behind 
 
 ![Cloak](battle/cloacks.gif)
 
-#### Blades
+### Blades
 
 Blades deal additional damage when striking a mob from behind. Strong back attacks have a short cooldown.
 
@@ -413,7 +413,7 @@ A dedicated parry mechanic is planned for the future: the player will dodge an i
 
 ![Blade](battle/dagger.gif)
 
-#### Canes
+### Canes
 
 When the player finishes using a Cane, it creates a chain attack. If the attack hits, it spawns a sprout that heals the player for **2 HP**.
 
@@ -423,7 +423,7 @@ Currently, the Forest Cane is the only Cane available. It drops from the Forest 
 
 In the future, Canes will become a separate weapon class focused on healing. They will have a long cooldown and a lengthy use time, leaving the player vulnerable. In exchange, their attacks will be relatively easy to land and deal considerable damage.
 
-#### Lunges
+### Lunges
 
 Lunges are performed when the player uses a sword while wearing Scabbards. Lunges have a cooldown, but with dual Scabbards the player can perform an additional lunge before the cooldown has finished.
 
@@ -431,7 +431,7 @@ Soul Scabbards create projectiles that home in on nearby mobs. On hit, these pro
 
 ![Scabbards](battle/scabbards.gif)
 
-#### In Progress
+### In Progress
 
 A two-handed weapon system is currently in development. Equipping a two-handed weapon will lock the off-hand slot.
 
