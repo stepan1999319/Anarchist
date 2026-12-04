@@ -2,7 +2,7 @@
 
 Before moving on to add-on development, I created several larger Minecraft projects using **vanilla mechanics and command blocks only**. These projects did not rely on add-ons, scripts, or external tools.
 
-Most of my earlier command-block projects have unfortunately been lost over time. This repository preserves footage from the last large project I worked on during that period.
+Most of my earlier command-block projects have unfortunately been lost over time. This repository preserves footage from the last large project I worked on, along with a world download for another PvP project.
 
 ![Project Overview](Rogalic/video5231281758644772036-ezgif.com-video-to-gif-converter.gif)
 
@@ -34,14 +34,35 @@ I also created a dedicated room where players could choose a level by placing th
 
 ![Gameplay Footage](Rogalic/video5231281758644772041-ezgif.com-video-to-gif-converter.gif)
 
-## Other Command-Block Projects
+## PvP Project
 
-In addition to this roguelike, I worked on several other vanilla projects:
+A small showcase of gameplay from a PvP project I made for playing with friends. There is nothing particularly unusual about this project; my main goal was to recreate specific characters from the game.
 
-- **Dead by Daylight-inspired mode** — an asymmetric multiplayer mode with hunters and survivors.
-- **PvP class-based projects** — three separate PvP projects built around different playable classes.
+![Character Showcase — 25](PvP/IMG_9725.gif)
 
-These projects were also created entirely with command blocks, but their footage and project files have not survived.
+![Character Showcase — 24](PvP/IMG_9724.gif)
+
+The second set focuses on another group of abilities. These were considerably more complex to implement.
+
+![Advanced Abilities — 27](PvP/IMG_9727.gif)
+
+![Advanced Abilities — 21](PvP/IMG_9721.gif)
+
+![Advanced Abilities — 26](PvP/IMG_9726.gif)
+
+## Metal Gear Excelsus
+
+This was my very first command-block project. I tried to recreate the machine's attacks using command blocks.
+
+![Metal Gear Excelsus — Footage 1](Metal_Gear_Exelsus/IMG_9729.gif)
+
+![Metal Gear Excelsus — Footage 2](Metal_Gear_Exelsus/IMG_9728.gif)
+
+## Another PvP Project
+
+I no longer remember how to select and clear abilities in this project, so I cannot provide a proper gameplay demonstration. However, I have uploaded the world to this repository, so anyone can download it and explore the project freely.
+
+[Download the project world](For_My_Friends.mcworld).
 
 ## World Download
 
