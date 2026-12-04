@@ -60,9 +60,7 @@ This was my very first command-block project. I tried to recreate the machine's 
 
 ## Another PvP Project
 
-I no longer remember how to select and clear abilities in this project, so I cannot provide a proper gameplay demonstration. However, I have uploaded the world to this repository, so anyone can download it and explore the project freely.
-
-[Download the project world](For_My_Friends.mcworld).
+I no longer remember how to select and clear abilities in this project, so I cannot provide a proper gameplay demonstration. However, I have uploaded the world to this repository, so anyone can download it and explore the project freely. The download link is provided below.
 
 ## World Download
 
